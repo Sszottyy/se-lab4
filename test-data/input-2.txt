@@ -1,0 +1,6 @@
+#GT4500 10-10 torpedo with 0,0 chance.  fire several times
+GT4500,10,0,10,0
+#fire several times
+TORPEDO,SINGLE
+TORPEDO,SINGLE
+TORPEDO,SINGLE

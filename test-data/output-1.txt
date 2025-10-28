@@ -1,0 +1,3 @@
+#should fire all
+SUCCESS#<-GT4500
+SUCCESS#<-TORPEDO,ALL

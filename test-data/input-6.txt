@@ -1,0 +1,2 @@
+#wrong GT4500 parameter
+GT4500,10,2,10,
